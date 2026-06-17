@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thông tin đăng ký</title>
+    <style>
+       
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f5f7;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        
+        .form-container {
+            background-color: #ffffff;
+            width: 100%;
+            max-width: 750px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+       
+        .form-header {
+            background-color: #8cb650;
+            color: #000000;
+            text-align: center;
+            padding: 20px;
+            font-size: 28px;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+        }
+
+       
+        .form-body {
+            padding: 40px;
+        }
+
+        
+        .form-row {
+            display: flex;
+            align-items: center;
+            margin-bottom: 22px;
+        }
+
+        .form-row label {
+            width: 150px;
+            font-size: 15px;
+            color: #000;
+            font-weight: 500;
+        }
+
+        .form-row .input-field {
+            flex: 1;
+        }
+
+       
+        .text-input, .date-input, .select-input, .file-input {
+            width: 100%;
+            border: none;
+            border-bottom: 1px solid #000000;
+            padding: 5px 0;
+            font-size: 14px;
+            outline: none;
+            background: transparent;
+        }
+
+       
+        ::placeholder {
+            color: #a9a9a9;
+            opacity: 1;
+        }
+
+        
+        .radio-group, .checkbox-group {
+            display: flex;
+            gap: 20px;
+            font-size: 14px;
+        }
+
+        .radio-group label, .checkbox-group label {
+            width: auto;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            cursor: pointer;
+        }
+
+        
+        .textarea-row {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 25px;
+        }
+
+        .textarea-row label {
+            margin-bottom: 8px;
+            font-size: 15px;
+        }
+
+        .textarea-field {
+            width: 100%;
+            height: 120px;
+            border: 1px solid #000000;
+            padding: 10px;
+            font-size: 14px;
+            outline: none;
+            resize: none;
+        }
+
+       
+        .button-group {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 10px;
+        }
+
+        .btn {
+            background-color: #8cb650;
+            color: #000000;
+            border: 1px solid #5c7e30;
+            padding: 8px 24px;
+            font-size: 15px;
+            font-weight: bold;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .btn:hover {
+            background-color: #7aa343;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+        <div class="form-header">Thông tin đăng ký</div>
+        
+        <form class="form-body" action="#" method="POST">
+            
+            <div class="form-row">
+                <label for="fullname">Họ tên:</label>
+                <div class="input-field">
+                    <input type="text" id="fullname" class="text-input" placeholder="Nhập họ tên">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <label for="birthday">Ngày sinh:</label>
+                <div class="input-field">
+                    <input type="date" id="birthday" class="date-input">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <label>Giới tính:</label>
+                <div class="input-field radio-group">
+                    <label><input type="radio" name="gender" value="Nam"> Nam</label>
+                    <label><input type="radio" name="gender" value="Nữ"> Nữ</label>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <label for="address">Địa chỉ:</label>
+                <div class="input-field">
+                    <input type="text" id="address" class="text-input" placeholder="Nhập địa chỉ">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <label for="mssv">MSSV:</label>
+                <div class="input-field">
+                    <input type="text" id="mssv" class="text-input" placeholder="Nhập mã số sinh viên">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <label for="class">Lớp:</label>
+                <div class="input-field">
+                    <select id="class" class="select-input">
+                        <option value="DA25TTD">DA25TTD</option>
+                        <option value="DA25TTB">DA25TTB</option>
+                        <option value="DA25TTA">DA25TTA</option>
+                        <option value="DA25TTC">DA25TTC</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <label for="phone">Số điện thoại:</label>
+                <div class="input-field">
+                    <input type="tel" id="phone" class="text-input" placeholder="Nhập số điện thoại">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <label for="email">Email:</label>
+                <div class="input-field">
+                    <input type="email" id="email" class="text-input" placeholder="Nhập email">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <label for="avatar">Ảnh đại diện:</label>
+                <div class="input-field">
+                    <input type="file" id="avatar" class="file-input">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <label>Sở trường:</label>
+                <div class="input-field checkbox-group">
+                    <label><input type="checkbox" name="skills" value="web-design"> Thiết kế web</label>
+                    <label><input type="checkbox" name="skills" value="web-dev"> Lập trình web</label>
+                    <label><input type="checkbox" name="skills" value="chinese"> Thành thạo tiếng Trung</label>
+                </div>
+            </div>
+
+            <div class="textarea-row">
+                <label for="description">Mô tả sơ lược:</label>
+                <textarea id="description" class="textarea-field"></textarea>
+            </div>
+
+            <div class="button-group">
+                <button type="button" class="btn">Hủy bỏ</button>
+                <button type="submit" class="btn">Đăng ký</button>
+            </div>
+
+        </form>
+    </div>
+
+</body>
+</html>

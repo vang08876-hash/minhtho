@@ -1,0 +1,74 @@
+<style>
+    .login-box {
+        width: 400px;
+        margin: auto;
+        border: 1px solid #ddd;
+        padding: 15px;
+        background: #fff;
+    }
+    .inner-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 10px;
+    }
+    .inner-table td {
+        border: 1px solid #ccc;
+    }
+    .inner-table input {
+        width: 100%;
+        border: none;
+        padding: 10px;
+        outline: none;
+    }
+    .icon-cell {
+        width: 40px;
+        background: #eee;
+        text-align: center;
+        color: #666;
+    }
+    .full-btn {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 5px;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+    .blue { background: #007bff; }
+    .red { background: #dc3545; }
+</style>
+
+<div class="login-box">
+    <center>
+        <img src="TVU-RGB.png" width="80">
+        <h4>PHẦN MỀM TIN HỌC</h4>
+    </center>
+
+    <table class="inner-table">
+        <tr>
+            <td><input type="text" placeholder="Email"></td>
+            <td class="icon-cell"><i class="fa fa-envelope"></i></td>
+        </tr>
+    </table>
+
+    <table class="inner-table">
+        <tr>
+            <td><input type="password" placeholder="Mật khẩu"></td>
+            <td class="icon-cell"><i class="fa fa-lock"></i></td>
+        </tr>
+    </table>
+
+    <table style="width:100%">
+        <tr>
+            <td><input type="checkbox"> <b>Nhớ mật khẩu</b></td>
+            <td style="text-align: right;">
+                <button class="full-btn blue" style="width: 120px;"><a href="gioithieubanthan.html" style="color: white; text-decoration: none;">Đăng nhập</a></button>
+            </td>
+        </tr>
+    </table>
+
+    <button class="full-btn blue">Sinh viên (Đăng nhập bằng Email Microsoft)</button>
+    <button class="full-btn red">Giảng viên (Đăng nhập bằng Email TVU)</button>
+    <p><a href="#">Quên mật khẩu?</a></p>
+</div>
